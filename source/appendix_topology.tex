@@ -52,7 +52,7 @@ We now examine how this freedom enters the evolution of a state and the comparis
 
 We return to the time-dependent Schrödinger equation~\eqref{time-dependent_Schrodinger_equation}.
 Let the hamiltonian depend smoothly on a set of real parameters $\vec{\lambda}(t)$.
-At each instant, its normalized eigenstate satisfies:
+For any instant, its normalized eigenstate satisfies:
 
 \begin{equation}
     \hat{h}(\vec{\lambda}(t))\ket{n(t)}=E_n(t)\ket{n(t)},
@@ -103,11 +103,11 @@ At the same adiabatic order, we obtain:
 \label{projected_adiabatic_phase_appendix}
 \end{equation}
 
-The projection determines the phase within the retained instantaneous eigenspace.
-Components orthogonal to this space give the transition corrections that we neglect in the adiabatic approximation.
+Accordingly,, this projection determines the phase $\gamma_n(t)$ in the retained instantaneous eigenspace.
+In the adiabatic approximation, we can neglect the components orthogonal to this space,
+which drive transitions to other levels.
 The single-state form in equation~\eqref{adiabatic_phase_separation_appendix} is consequently an approximate solution when the driving takes a finite time.
-
-Using the chain rule, we now express the geometric contribution as an integral along the parameter path $C_t$:
+By the chain rule, we therefore express the geometric contribution as an integral along the parameter path $C_t$:
 
 \begin{equation}
 \left\{\begin{aligned}
@@ -121,7 +121,7 @@ Using the chain rule, we now express the geometric contribution as an integral a
 \label{geometric_parameter_integral_appendix}
 \end{equation}
 
-here, we set $\gamma_n(0)=0$.
+here, we set the initial geometric phase as $\gamma_n(0)=0$.
 Traversing the same oriented path at a different rate leaves this line integral unchanged within the adiabatic description,
 whereas the dynamical phase generally changes.
 This explains the geometric character of $\gamma_n$.
