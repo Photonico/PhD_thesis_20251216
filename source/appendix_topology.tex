@@ -5,11 +5,11 @@
 The electronic states introduced in appendix~\ref{cha:appendix_quantum} carry both amplitudes and phases.
 When we compare states at different parameter values, we must account for their relative phases.
 In this appendix, we develop this connection through the Berry phase, the Berry connection, and the Berry curvature~\cite{cayssol2021topological}.
-We then return to a group of electronic bands and establish the time-reversal properties of spinor states.
+Then, we return to a group of electronic bands and establish the time-reversal properties of spinor states.
 We apply these results to the band-subspace and parity analysis in chapter~\ref{cha:fundamentals_c}.
 
-We referred to the educational video by Tony Low at the University of Minnesota Twin Cities~\cite{low2025berry},
-and develop the discussion of the Berry phase, connection, and curvature.
+We draw on the educational video by Tony Low at the University of Minnesota Twin Cities~\cite{low2025berry}
+to develop the discussion of the Berry phase, connection, and curvature.
 
 \newpage
 \FloatBarrier
@@ -17,7 +17,7 @@ and develop the discussion of the Berry phase, connection, and curvature.
 \label{sec:berry_phase_topology}
 
 % opening paragraph
-The time-dependent Schrödinger equation demonstrates the evolution of a quantum state with a given hamiltonian.
+The time-dependent Schrödinger equation describes the evolution of a quantum state with a given hamiltonian.
 When the hamiltonian changes slowly and returns to its initial form,
 its quantum state can acquire a phase,
 which depends on the path through parameter space~\cite{resta2000manifestations}.
@@ -44,7 +44,7 @@ $\ket{u_{n\vec{k}}}\bra{u_{n\vec{k}}}$.
 The transformed ket therefore represents the same physical state.
 However, a derivative with respect to $\vec{k}$ also differentiates the chosen phase.
 Consequently, we must account for this freedom when connecting states at different wave vectors.
-We now examine how this freedom enters the evolution of a state and the comparison of neighbouring states.
+In what follows, we examine how this freedom enters the evolution of a state and the comparison of neighbouring states.
 
 \FloatBarrier
 \subsection{From adiabatic evolution to the geometric phase}
@@ -89,7 +89,7 @@ $\ket{\Psi_0(t)}=\mathrm{e}^{\mathrm{i}\delta_n(t)}\ket{n(t)}$ and:
 
 The right-hand side need not vanish.
 The additional phase $\gamma_n(t)$ accounts for the change of the instantaneous eigenstate itself.
-We now substitute the state with both phases into the Schrödinger equation and project onto $\bra{n(t)}$.
+Next, we substitute the state with both phases into the Schrödinger equation and project onto $\bra{n(t)}$.
 At the same adiabatic order, we obtain:
 
 \begin{equation}
@@ -103,7 +103,7 @@ At the same adiabatic order, we obtain:
 \label{projected_adiabatic_phase_appendix}
 \end{equation}
 
-Accordingly,, this projection determines the phase $\gamma_n(t)$ in the retained instantaneous eigenspace.
+Accordingly, this projection determines the phase $\gamma_n(t)$ in the instantaneous eigenspace.
 In the adiabatic approximation, we can neglect the components orthogonal to this space,
 which drive transitions to other levels.
 The single-state form in equation~\eqref{adiabatic_phase_separation_appendix} is consequently an approximate solution when the driving takes a finite time.
@@ -123,16 +123,15 @@ By the chain rule, we therefore express the geometric contribution as an integra
 
 here, we set the initial geometric phase as $\gamma_n(0)=0$.
 Traversing the same oriented path at a different rate leaves this line integral unchanged within the adiabatic description,
-whereas the dynamical phase generally changes.
-This explains the geometric character of $\gamma_n$.
-We now take the wave vector $\vec{k}$ as the parameter and recover the same connection directly from neighbouring Bloch states.
+while the dynamical phase generally changes.
+This property demonstrates the geometric character of $\gamma_n$.
+Taking the wave vector $\vec{k}$ as the parameter, we recover the same connection directly from neighbouring Bloch states.
 Their comparison requires no actual time evolution of an electron.
 
 \FloatBarrier
 \subsection{Connecting neighbouring states}
 
-We first consider a single normalized band that is non-degenerate along a path.
-We first identify the phase information in this single-band case, then return to a group of bands.
+We first consider a single normalized band that is non-degenerate along a path, and later return to a group of bands.
 We choose a local gauge in which the state varies smoothly with $\vec{k}$.
 For a small displacement $\dif\vec{k}$, we expand the overlap between neighbouring cell-periodic states as:
 
@@ -178,7 +177,7 @@ and $\vec{\mathcal{A}}_n\cdot\dif\vec{k}$ is dimensionless.
 Equation~\eqref{neighbouring_bloch_overlap_topology} consequently takes the form
 $1-\mathrm{i}\,\vec{\mathcal{A}}_n\cdot\dif\vec{k}$ to first order.
 
-We next substitute the phase transformation in equation~\eqref{bloch_phase_freedom_topology} into this definition.
+Next, we substitute the phase transformation in equation~\eqref{bloch_phase_freedom_topology} into this definition.
 We differentiate both the phase factor and the state, and obtain:
 
 \begin{equation}
@@ -204,15 +203,15 @@ For an open path from $\vec{k}_\mathrm{i}$ to $\vec{k}_\mathrm{f}$, the connecti
 \end{equation}
 
 The integral alone is therefore gauge dependent on an open path.
-We can also define an open-path geometric phase by specifying an endpoint comparison;
-when the endpoint overlap is non-zero, adding its argument
+We can also define an open-path geometric phase by specifying an endpoint comparison.
+When the endpoint overlap is non-zero, adding its argument
 $\arg\braket{u_{n\vec{k}_\mathrm{i}}|u_{n\vec{k}_\mathrm{f}}}$ cancels these endpoint changes.
 For the band-topology discussion, we now consider a closed path.
 
 \FloatBarrier
 \subsection{Parallel transport}
 
-Before closing the path, we ask how to compare phases locally.
+Before closing the path, let us consider how to compare phases locally.
 We introduce a smooth path coordinate $s$ and change the representative at each point by the accumulated connection integral:
 
 \begin{equation}
@@ -276,7 +275,7 @@ $\ket{\bar{u}_n(s_\mathrm{f})}=\mathrm{e}^{\mathrm{i}\gamma_n(C)}\ket{\bar{u}_n(
 This phase mismatch is the holonomy of parallel transport around the loop.
 A parallel-transported representative is also periodic only when the Berry phase vanishes modulo $2\mathrm{\pi}$.
 
-We next recover the same cancellation by discretizing the path into $M$ points.
+Next, we recover the same cancellation by discretizing the path into $M$ points.
 We identify the endpoint with the starting point and write:
 
 \begin{equation}
@@ -294,14 +293,14 @@ The mesh must be fine enough that successive overlaps are non-zero.
 Every local phase then appears once in a bra and once in a ket, so it cancels from the product.
 The minus sign follows from the convention in equation~\eqref{berry_connection_topology}.
 At a finite mesh spacing, the overlap product generally has a magnitude smaller than unity.
-Its argument gives the phase; the magnitude is not an additional phase contribution.
+Its argument gives the phase, while the magnitude does not add a separate phase contribution.
 Equation~\eqref{neighbouring_bloch_overlap_topology} recovers the connection integral as the spacing tends to zero.
 
 We illustrate this cancellation with four points on the same closed path in figure~\ref{fig:phase_gauge_appendix}.
 For brevity, we denote the states by $\ket{u_j}\coloneqq\ket{u_{n\vec{k}_j}}$ and their overlap product by
 $Z_C\coloneqq\prod_{j=0}^{3}\braket{u_j|u_{j+1}}$, with $\ket{u_4}=\ket{u_0}$ after the endpoint identification.
 The green points specify the wave vectors, while the orange pointers show the extra phase factors chosen for the state representatives.
-In panel (a), these factors are all unity; in panel (b), we replace each representative by $\ket{u'_j}=\mathrm{e}^{\mathrm{i}\varphi_j}\ket{u_j}$.
+In panel (a), these factors are all unity, while in panel (b), we replace each representative by $\ket{u'_j}=\mathrm{e}^{\mathrm{i}\varphi_j}\ket{u_j}$.
 The pointers therefore describe phase choices.
 Each overlap acquires the factor $\mathrm{e}^{\mathrm{i}(\varphi_{j+1}-\varphi_j)}$.
 For a consistent closed-loop choice, $\mathrm{e}^{\mathrm{i}\varphi_4}=\mathrm{e}^{\mathrm{i}\varphi_0}$, and the product of these factors is unity.
@@ -315,10 +314,9 @@ Consequently, the two choices give the same $Z_C$ and the same closed-loop phase
 \end{figure}
 
 The Berry phase describes the geometry of the electronic states along a chosen loop.
-Here, following the loop means comparing stationary states at successive wave vectors;
-we do not need to prescribe an actual time evolution of the electron.
+Here, following the loop means comparing stationary states at successive wave vectors, without prescribing an actual time evolution of the electron.
 Changing the arbitrary phase of each state leaves the closed-loop result unchanged,
-whereas a smooth change of the hamiltonian or the loop can change $\mathrm{e}^{\mathrm{i}\gamma_n(C)}$ continuously,
+while a smooth change of the hamiltonian or the loop can change $\mathrm{e}^{\mathrm{i}\gamma_n(C)}$ continuously,
 provided the band remains non-degenerate along the loop.
 The phase $\gamma_n(C)$ is not generally restricted to $0$ or $\mathrm{\pi}$.
 The two-dimensional $\mathbb{Z}_2$ index requires additional structure, which comes from time-reversal symmetry and the full selected band subspace.
@@ -328,8 +326,7 @@ The two-dimensional $\mathbb{Z}_2$ index requires additional structure, which co
 \label{subsec:berry_curvature_appendix}
 
 The closed-loop phase compares states around a finite path.
-We now ask how to describe this geometric information locally over a surface.
-For a smooth non-degenerate band, we define the Berry curvature through the antisymmetric derivatives of the connection~\cite{xiao2010berry}:
+To describe this geometric information locally over a surface, we define the Berry curvature for a smooth non-degenerate band through the antisymmetric derivatives of the connection~\cite{xiao2010berry}:
 
 \begin{equation}
 \begin{aligned}
@@ -346,7 +343,7 @@ For a smooth non-degenerate band, we define the Berry curvature through the anti
 
 here, $\ket{\partial_{k_i}u_{n\vec{k}}}$ denotes $\partial_{k_i}\ket{u_{n\vec{k}}}$.
 Under a smooth gauge transformation, the additional mixed derivatives of $\varphi_n$ cancel, giving $\mathcal{F}'_{n,ij}=\mathcal{F}_{n,ij}$.
-Thus the single-band curvature is gauge invariant even though the connection depends on the gauge.
+Thus, the single-band curvature is gauge invariant even though the connection depends on the gauge.
 For an oriented surface $S$ in the $(k_x,k_y)$ plane, Stokes' theorem gives:
 
 \begin{equation}
@@ -360,8 +357,8 @@ For an oriented surface $S$ in the $(k_x,k_y)$ plane, Stokes' theorem gives:
 This expression assumes that the band remains non-degenerate on the surface and that a smooth gauge is available over it.
 The surface orientation fixes the boundary orientation.
 For a sufficiently small loop, the curvature consequently gives the geometric phase per oriented area.
-A loop winding around the periodically identified Brillouin zone need not bound such a surface within that zone;
-equation~\eqref{berry_phase_closed_path_topology} still defines its phase, but the surface expression requires this additional check.
+A loop winding around the periodically identified Brillouin zone need not bound such a surface within that zone.
+Equation~\eqref{berry_phase_closed_path_topology} still defines its phase, while the surface expression requires this additional check.
 
 \FloatBarrier
 \subsection{The curvature in different dimensions}
@@ -383,7 +380,7 @@ In two dimensions, $\mathcal{F}_{n,xy}$ is the perpendicular curvature component
 The relation resembles $\vec{B}=\nabla_{\vec{r}}\times\vec{A}_\mathrm{EM}$ in electrodynamics.
 The connection plays the role of a vector potential, while the curvature plays the role of its field strength.
 Adding a gradient changes the potential but leaves its curl unchanged.
-Here, the field describes the electronic states in parameter space; the parameter space itself can be flat~\cite{xiao2010berry}.
+Here, the field describes the electronic states in parameter space, while the parameter space itself can be flat~\cite{xiao2010berry}.
 
 For an arbitrary number of parameters, differential forms express the line and surface elements directly~\cite{hassani2013mathematical,nakahara2018geometry}.
 Denoting the corresponding one-form and two-form by $\mathcal{A}_n$ and $\mathcal{F}_n$, we write:
@@ -400,15 +397,15 @@ Denoting the corresponding one-form and two-form by $\mathcal{A}_n$ and $\mathca
 here, $\dif$ acting on a form denotes the exterior derivative.
 The wedge product represents an oriented area element, with
 $\dif k_i\wedge\dif k_j=-\dif k_j\wedge\dif k_i$ and $\dif k_i\wedge\dif k_i=0$.
-These forms collect the same components used above;
-integrating the one-form along a boundary or the two-form over its surface gives equation~\eqref{berry_curvature_stokes_appendix}.
+These forms collect the same components used above.
+Integrating the one-form along a boundary or the two-form over its surface gives equation~\eqref{berry_curvature_stokes_appendix}.
 
 \FloatBarrier
 \subsection{The curvature from a projector}
 
 The phase freedom in equation~\eqref{bloch_phase_freedom_topology} leaves the single-state projector
 $\hat{\mathcal{P}}_n=\ket{u_{n\vec{k}}}\bra{u_{n\vec{k}}}$ unchanged.
-This projector alone consequently cannot determine the gauge-dependent connection.
+Consequently, determining the gauge-dependent connection requires a phase choice beyond the projector.
 We differentiate $\hat{\mathcal{P}}_n^2=\hat{\mathcal{P}}_n$ and use its constant unit trace to obtain:
 
 \begin{equation}
@@ -430,7 +427,7 @@ The projector therefore determines the curvature, while a connection additionall
 \subsection{A two-component example}
 \label{subsec:berry_two_component_example_appendix}
 
-We now apply these definitions to two orthonormal basis states $\ket{\uparrow}$ and $\ket{\downarrow}$.
+Now, we apply these definitions to two orthonormal basis states $\ket{\uparrow}$ and $\ket{\downarrow}$.
 We keep this basis fixed throughout the calculation.
 For angular parameters $\theta$ and $\varphi$, we introduce the normalized state and hamiltonian:
 
@@ -448,7 +445,7 @@ For angular parameters $\theta$ and $\varphi$, we introduce the normalized state
 
 The state $\ket{v}$ has energy $-\Delta/2$, while its orthogonal partner has energy $\Delta/2$.
 The level separation therefore stays finite as the parameters change.
-The angles specify this illustrative hamiltonian; they are independent of the crystal wave vectors used in the thesis calculations.
+The angles specify this illustrative hamiltonian, and they are independent of the crystal wave vectors used in the thesis calculations.
 We evaluate the two derivatives and obtain:
 
 \begin{equation}
@@ -480,13 +477,14 @@ For a loop at fixed $\theta=\theta_0$, traversed with $\varphi$ increasing from 
 \end{equation}
 
 Integrating $\mathcal{F}_{\theta\varphi}$ over the cap $0\leq\theta\leq\theta_0<\mathrm{\pi}$, we recover the same result.
-The chosen state is smooth over this cap; at the south pole $\theta=\mathrm{\pi}$, we must choose a different phase convention to remove its dependence on $\varphi$.
+The chosen state is smooth over this cap.
+At the south pole $\theta=\mathrm{\pi}$, we must choose a different phase convention to remove its dependence on $\varphi$.
 At $\theta_0=\mathrm{\pi}/2$, the phase is $-\mathrm{\pi}$, although the state representative returns to itself after a full turn.
 Its parallel-transported representative instead returns with the factor $\mathrm{e}^{-\mathrm{i}\mathrm{\pi}}=-1$.
 The example therefore connects the local connection and curvature to the closed-loop phase.
 It also shows why a geometric phase can vary continuously with the path while the two levels remain separated.
 
-We now represent the same example geometrically.
+Next, we represent the same example geometrically.
 For the state in equation~\eqref{two_component_berry_state_appendix}, the expectation values of the Pauli operators define a unit vector:
 
 \begin{equation}
@@ -501,7 +499,8 @@ here, $\hat{\sigma}_i$ are the Pauli operators in the fixed basis $\ket{\uparrow
 The vector $\vec{n}$ specifies a point on the unit sphere, often called the Bloch sphere.
 Multiplying $\ket{v}$ by an overall phase leaves all three expectation values unchanged,
 so one point represents a normalized state up to this phase freedom.
-This sphere describes the two-component state; its coordinates are not the crystal wave vector or the real-space position of an electron.
+This sphere describes the two-component state.
+Its coordinates are not the crystal wave vector or the real-space position of an electron.
 
 For a second path, we choose $\theta_0=\mathrm{\pi}/3$, as shown in figure~\ref{fig:geometric_phase_appendix}(a).
 The blue arrows show the direction of increasing $\varphi$ along the boundary of the shaded northern cap.
@@ -559,7 +558,8 @@ In two dimensions, we sum its charge-current contribution over occupied states a
 
 here, $j_x=\sigma_{xy}^{\mathrm{int}}E_y$ fixes the sign convention,
 and $f_{n\vec{k}}$ is the Fermi--Dirac occupation.
-This is the intrinsic Hall contribution~\cite{nagaosa2010anomalous}; the ordinary Hall effect also involves the Lorentz force from a real magnetic field.
+This is the intrinsic Hall contribution~\cite{nagaosa2010anomalous}.
+The ordinary Hall effect also involves the Lorentz force from a real magnetic field.
 For an isolated band, the integrated curvature defines a Chern number.
 For a band insulator at zero temperature, the Hall expression then reduces to~\cite{thouless1982quantized}:
 
@@ -574,8 +574,8 @@ During a smooth deformation, this integer can change only when the band loses it
 For a band insulator with broken time-reversal symmetry, this relation describes the quantized anomalous Hall response.
 With a magnetic field, the corresponding analysis uses magnetic bands.
 Time-reversal-related states instead cancel their contributions to the intrinsic charge Hall conductivity.
-They can still contribute to a spin Hall response, whose matrix elements involve the spin-current operator;
-with spin-orbit coupling, this is not generally the difference of two independent spin-channel curvatures.
+They can still contribute to a spin Hall response, whose matrix elements involve the spin-current operator.
+With spin-orbit coupling, this is not generally the difference of two independent spin-channel curvatures.
 These examples explain the physical role of the curvature~\cite{xiao2010berry}.
 The time-reversal invariant $\mathbb{Z}_2$ index used in this thesis requires the full band subspace, to which we now return.
 
@@ -583,10 +583,9 @@ The time-reversal invariant $\mathbb{Z}_2$ index used in this thesis requires th
 \subsection{From an individual band to a band subspace}
 
 So far, we have followed a single band separately from the other bands along the path.
-We now consider spinful time-reversal-symmetric systems, where degeneracies also enter the problem.
-Within a degenerate group, the hamiltonian alone does not select a unique state to follow.
-Different choices can mix these states, rather than merely change their individual phases.
-The degenerate subspace alone therefore does not fix an individual-band Berry phase.
+Now, we consider spinful time-reversal-symmetric systems, where degeneracies also enter the problem.
+Within a degenerate group, states of the same energy can mix under any unitary rotation, rather than merely changing their individual phases.
+Therefore, the hamiltonian does not select a unique state to follow, and the degenerate subspace requires a matrix description beyond an individual-band Berry phase.
 We return to the projector in equation~\eqref{band_subspace_projector_topology}.
 
 Within its $2N_\mathrm{p}$-dimensional subspace, we may choose a different orthonormal basis:
@@ -625,7 +624,7 @@ and the actual Bloch states belong to a complex Hilbert space of general dimensi
     \label{fig:subspace_basis_appendix}
 \end{figure}
 
-We now extend the single-state Berry connection to this basis.
+Next, we extend the single-state Berry connection to this basis.
 We apply the derivative in equation~\eqref{berry_connection_topology} to each pair of basis states and obtain a matrix connection~\cite{wilczek1984appearance}:
 
 \begin{equation}
@@ -657,12 +656,12 @@ The corresponding curvature is also a matrix:
 
 The commutator accounts for the order of the matrix operations.
 This is the non-Abelian generalization of equation~\eqref{abelian_berry_curvature_appendix}~\cite{wilczek1984appearance,xiao2010berry}.
-The matrix curvature transforms covariantly under a change of basis; its trace is gauge invariant.
+The matrix curvature transforms covariantly under a change of basis, while its trace is gauge invariant.
 The same differential-form notation applies with matrix-valued coefficients~\cite{hassani2013mathematical}, and gives
 $\mathcal{F}=\dif\mathcal{A}-\mathrm{i}\mathcal{A}\wedge\mathcal{A}$.
 The ordered matrix products in the wedge term give the commutator in equation~\eqref{nonabelian_berry_curvature_appendix}.
-Consequently, assigning independent single-band phases to arbitrary members of a degenerate pair does not characterize the whole subspace.
-We now ask whether we can join these local bases over the whole Brillouin zone
+Consequently, assigning independent single-band phases to arbitrary members of a degenerate pair cannot describe the whole subspace.
+In what follows, we examine whether these local bases can be joined over the whole Brillouin zone
 while respecting time-reversal pairing.
 This is a constraint on the full subspace, beyond the phase accumulated around one loop.
 Using inversion symmetry, we evaluate the corresponding $\mathbb{Z}_2$ index from parity eigenvalues in chapter~\ref{cha:fundamentals_c}.
@@ -704,8 +703,7 @@ here, $\hat{\sigma}_y$ is the Pauli operator in the chosen spin basis,
 $\hat{K}$ takes the complex conjugate in the position and spin representation,
 and $\hat{I}$ is the identity operator.
 The last relation states the symmetry condition on the hamiltonian.
-It applies to the non-magnetic spinful problem considered here;
-spin-orbit coupling alone does not break time-reversal symmetry.
+It applies to the non-magnetic spinful problem considered here, since spin-orbit coupling preserves time-reversal symmetry.
 
 Physically, time reversal reverses both the momentum and the spin.
 The complex-conjugation operation also conjugates the coefficients of a linear combination:
@@ -723,7 +721,7 @@ $\hat{\Theta}\ket{\uparrow}=-\ket{\downarrow}$ and
 $\hat{\Theta}\ket{\downarrow}=\ket{\uparrow}$.
 Applying time reversal twice therefore returns either spin state with a minus sign,
 which explains $\hat{\Theta}^2=-\hat{I}$.
-We therefore distinguish the two components of one spinor from its time-reversed partner, which is another complete state.
+Therefore, we distinguish the two components of one spinor from its time-reversed partner, which is another complete state.
 
 The operator $\hat{\Theta}$ preserves norms while conjugating inner products, and is therefore antiunitary.
 For any two states, it satisfies
