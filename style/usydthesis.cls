@@ -179,6 +179,7 @@
       \degree
     \vfil\vfil
       {\large\department\\
+      \@ifundefined{faculty}{}{\faculty\\}
       The University of Sydney\\
       Australia}\\
       \vskip6mm
